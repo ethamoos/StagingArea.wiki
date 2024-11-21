@@ -72,3 +72,5 @@ As we can see, managing this is something which is currently quite clunky within
 * Select a device by ID and then change its assigned prestage
 * Enter a device not currently assigned to a prestage and add it to one
 * Remove a device from a prestage
+
+See above in the wiki for instructions on how to do these different tasks.
