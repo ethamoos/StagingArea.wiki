@@ -24,11 +24,12 @@ Beyond this point it is still possible to create separate departments, categorie
 
 In this sense, managing the prestage your devices belong to is really important and something that you want to be able to keep track of, easily. Inspite of this, in the Jamf web interface doing this is actually not an easy task.
 
-**Complexity of Tracking A Device's Prestage **
+**Complexity of Tracking A Device's Prestage**
 
 To view what prestage a device is assigned to requires the following steps
 
 **Select Automated Device Enrollment in Global Management**
+
 ![global management 2](https://github.com/user-attachments/assets/1eba8850-0617-4bd1-bead-16cf5f8e7db9)
 
 
