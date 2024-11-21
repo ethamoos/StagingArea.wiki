@@ -1,4 +1,4 @@
-**The thinking behind JamfStaging Area**
+**The thinking behind Staging Area**
 
 Under Automated Device Enrollment (or DEP as many of us still prefer to call it) the Jamf pre-stage into which a device is added is the initial element that can be set to determine how the machine will be built. Although it is possible to use a single prestage for an entire organisation, and make customisations to the build at a later stage, for many this initial setting helps defines the build path for the device into the most basic build categories. 
 
