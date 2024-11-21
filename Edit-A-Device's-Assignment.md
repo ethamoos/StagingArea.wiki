@@ -13,3 +13,5 @@ To use the editor from this route you need to know the serial number of the devi
 You can select the target prestage from the dropdown menu.
 
 ![select target prestage from dropdown](https://github.com/user-attachments/assets/5763d6d6-2ad3-4f20-a008-33f8c43f0d22)
+
+From here you can also unassign a device by entering the serial number and clicking on Remove
