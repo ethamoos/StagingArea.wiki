@@ -50,6 +50,8 @@ To view what prestage a device is assigned to requires the following steps
 
 **Moving Devices Between Prestages**
 
+***
+
 Ideally, once a device is added to a pre-stage that is where it will stay, but in reality devices often move between pre-stages and there are various scenarios that require that.
 
 * Moving from a test to a live pre-stage
@@ -58,6 +60,7 @@ Ideally, once a device is added to a pre-stage that is where it will stay, but i
 
 As we can see, managing this is something which is currently quite clunky within the JSS and requires a lot of navigation.
 
+***
 
 **StagingArea** is a simple tool which will make this easier. Currently, it will do the following:
 
