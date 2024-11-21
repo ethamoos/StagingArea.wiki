@@ -1,0 +1,1 @@
+Here is a brief guide to the key features of Staging Area
