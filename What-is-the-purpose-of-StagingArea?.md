@@ -30,20 +30,21 @@ Beyond this point it is still possible to create separate departments, categorie
 
 To view what prestage a device is assigned to requires the following steps
 
-**Select Automated Device Enrollment in Global Management**
+1. **Select Automated Device Enrollment in Global Management**
 
 ![global management 2](https://github.com/user-attachments/assets/1eba8850-0617-4bd1-bead-16cf5f8e7db9)
 
 
-**Select Devices within Automated Device Enrollment**
+2. **Select Devices within Automated Device Enrollment**
 
 ![ABM](https://github.com/user-attachments/assets/e221ce85-f783-496c-a3af-c4afa005fc1f)
-**Select Apple School Manager or Apple Business Manager within Automated Device Enrollment**
+
+3. **Select Apple School Manager or Apple Business Manager within Automated Device Enrollment**
 
 ![select ABM](https://github.com/user-attachments/assets/b2c7a80b-c88f-4785-ae8d-c2e90ecde876)
 
 
-**Select an actual device and view/edit its current pre-stage assignment status**
+4. **Select an actual device and view/edit its current pre-stage assignment status**
 
 ![filter device edit](https://github.com/user-attachments/assets/ec68a133-401e-4d6b-a195-e7045cfc0c22)
 
