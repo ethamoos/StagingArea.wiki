@@ -17,4 +17,4 @@ Welcome to the StagingArea wiki!
 
 [What Is The Purpose Of StagingArea ](https://github.com/ethamoos/StagingArea/wiki/What-is-the-purpose-of-StagingArea%3F)
 
-[License](https://github.com/ethamoos/StagingArea/wiki/License)
+[License](https://github.com/ethamoos/StagingArea/blob/main/LICENSE)
