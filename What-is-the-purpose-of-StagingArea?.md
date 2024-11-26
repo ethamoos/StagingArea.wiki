@@ -20,7 +20,9 @@ The prestage that a device is assigned to can therefore determine if a machine i
 * A Stripped down research machine with minimal management
 * Or any other variation that you might choose.
 
-Of course beyond this point it is still possible to create separate departments, categories and other ways of organising your assets but the prestage is a good starting point and way of sorting different types of builds. With that in mind, managing the prestage your devices belong to is really important and something that you want to be able to keep track of easily. 
+Of course beyond this point it is still possible to create separate departments, categories and other ways of organising your assets but the prestage is a good starting point for sorting different types of builds. 
+
+With that in mind, managing the prestage your devices belong to is really important and something that you want to be able to keep track of easily. 
 
 
 ***
