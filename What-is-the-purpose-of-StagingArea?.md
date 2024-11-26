@@ -52,13 +52,13 @@ To view what prestage a device is assigned to requires the following steps
 
 ***
 
-Ideally, once a device is added to a pre-stage that is where it will stay, but in reality devices often move between pre-stages and there are various scenarios that require that.
+Ideally, once a device is added to a pre-stage that is where it will stay, but in reality devices often move between pre-stages and there are various scenarios where multiple devices will be rebuilt and reassigned several times.
 
 * Moving from a test to a live pre-stage
 * A device has been assigned to the wrong prestage and needs to be rebuilt. 
 * A device is within Jamf, but not in a prestage at all. 
 
-As we can see, managing this is something which is currently quite clunky within the JSS and requires a lot of navigation.
+As we can see, managing prestages in the web interface currently requires multiple clicks and visits to multiple screens. In Staging Area, we aim to stay in a single screen where possible and each alternative task is only a single click away.
 
 ***
 
