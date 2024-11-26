@@ -1,6 +1,6 @@
 **The thinking behind Staging Area**
 
-Under Automated Device Enrollment (or DEP as many of us still prefer to call it) the Jamf pre-stage into which a device is added is the initial element that can be set to determine how the machine will be built. Although it is possible to use a single prestage for an entire organisation, and make customisations to the build at a later stage, for many this initial setting helps defines the build path for the device into the most basic build categories. 
+Under Automated Device Enrollment (or DEP as many of us still prefer to call it) the Jamf pre-stage into which a device is added is the initial element that can be set to determine how the machine will be built. Although it is possible to use a single prestage and make customisations to the build at a later stage, for many a choice of prestages helps separate the build path for the device into a few basic build categories. 
 
 For example in a school with:
 
@@ -20,7 +20,7 @@ The prestage that a device is assigned to can therefore determine if a machine i
 * A Stripped down research machine with minimal management
 * Or any other variation that you might choose.
 
-Beyond this point it is still possible to create separate departments, categories and other ways of organising your assets but the prestage is a good starting point and way of sorting different types of builds. In this sense, managing the prestage your devices belong to is really important and something that you want to be able to keep track of, easily. Inspite of this, in the Jamf web interface doing this is actually not an easy task.
+Of course beyond this point it is still possible to create separate departments, categories and other ways of organising your assets but the prestage is a good starting point and way of sorting different types of builds. With that in mind, managing the prestage your devices belong to is really important and something that you want to be able to keep track of easily. 
 
 
 ***
